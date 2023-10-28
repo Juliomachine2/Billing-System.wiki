@@ -44,26 +44,29 @@ These will dictate how the Billing system should perform and behave.
 
 **Interface Requirements:**
 
-* **User Interface (UI): **Design and layout of the system.
+* **User Interface (UI):** Design and layout of the system.
 * **Application Programming Interface (API):** If your system will integrate with other software.
-* **Hardware Interfaces: **If your system interacts with specific hardware (e.g., barcode scanners).
+* **Hardware Interfaces:** If your system interacts with specific hardware (e.g., barcode scanners).
 
 **Constraints and Limitations:**
 
 * Identify any potential limitations, be it technological, budgetary, time-bound, or related to third-party dependencies.
 * Understand any regulatory constraints, especially if the billing system handles sensitive data or needs to comply with financial regulations.
-
-* Prioritization:
+ 
+**Prioritization:**
 
 * Not all requirements might be feasible or fit within the project's scope. Determine which features are essential for the MVP (Minimum Viable Product) and which can be added in later iterations.
-* Validation:
+
+**Validation:**
 
 * Ensure that the gathered requirements are clear, complete, consistent, and feasible.
 * Review and validate the requirements with stakeholders to ensure everyone's needs and expectations are met.
-* Documentation:
 
-* Document everything. This will be the reference for developers, testers, and any other team working on the project.
-* Use tools, diagrams (like UML), and formal requirement specification methods to document requirements comprehensively.
-* Feedback and Iteration:
+**Documentation:**
 
-* Requirement analysis is iterative. As the project evolves or when new  prototypes are developed, new requirements may emerge, or existing ones might change. Regular feedback sessions with stakeholders ensure that the project stays on track.
+* **Document everything**. This will be the reference for developers, testers, and any other team working on the project.
+* **Use tools, diagrams (like UML)**, and formal requirement specification methods to document requirements comprehensively.
+
+**Feedback and Iteration:**
+
+* **Requirement analysis is iterative.** As the project evolves or when new  prototypes are developed, new requirements may emerge, or existing ones might change. Regular feedback sessions with stakeholders ensure that the project stays on track.
